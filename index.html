@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritushree Dutta — DevSecOps &amp; Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Ritushree Dutta — DevSecOps & Cloud Engineer with 3+ years automating secure AWS delivery, CI/CD security gates, Terraform, Kubernetes (EKS), and AI-assisted operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        Ritushree Dutta <span class="brand-tag">DEVSECOPS · CLOUD</span>
+      </a>
+      <div class="nav-right">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#case-studies">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="meta-pill">Bangalore, India</span>
+          <span class="meta-sep">·</span>
+          <span class="meta-mono">3 YRS 10 MOS EXPERIENCE · AWS SAP · AWS SAA · TERRAFORM ASSOCIATE</span>
+        </div>
+
+        <h1 class="hero-title">
+          DevSecOps &amp; Cloud Engineer building <span>credential-free</span> CI/CD, hardened EKS platforms, and automated AWS infrastructure.
+        </h1>
+
+        <p class="hero-pitch">
+          I'm <strong>Ritushree Dutta</strong> — automating secure software delivery on AWS with Semgrep, Checkov, Trivy, Gitleaks, OIDC, Terraform, and Kubernetes (EKS), plus Amazon Bedrock AgentCore runtimes and AI-assisted operations.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#case-studies" class="btn btn-primary">View Projects</a>
+          <a href="assets/Ritushree_Dutta_DevSecOpS.pdf" class="btn btn-outline" download>Download Resume (PDF)</a>
+          <a href="https://github.com/rits1309" target="_blank" rel="noopener noreferrer" class="btn btn-text">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/duttaritushree" target="_blank" rel="noopener noreferrer" class="btn btn-text">LinkedIn ↗</a>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="metrics-strip" aria-label="Key Engineering Metrics">
+          <div class="metric-item">
+            <span class="metric-number">1,000+</span>
+            <span class="metric-caption">Security Hub findings remediated across IAM, VPC &amp; encryption</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">10,000+</span>
+            <span class="metric-caption">AWS resources auto-tagged across 20–25 accounts</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">~98% SLA</span>
+            <span class="metric-caption">Production EKS uptime &amp; 100+ EC2s patched via SSM</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">0 Keys</span>
+            <span class="metric-caption">Long-lived AWS credentials in CI (100% OIDC)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="case-studies" class="section section-border">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <span class="section-index">01 — SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+          </div>
+        </div>
+
+        <div class="case-list">
+          <!-- Project 1 -->
+          <article class="case-row">
+            <div class="case-header">
+              <div class="case-id-group">
+                <span class="case-index">01</span>
+                <span class="case-pill">Open Source · GitHub</span>
+              </div>
+              <div class="case-links">
+                <button class="link-btn" data-modal="case-1">Expand Diagram</button>
+                <a href="https://github.com/rits1309/AWS-Infrastructure-Troubleshooting-Chatbot" target="_blank" rel="noopener noreferrer" class="link-btn muted">GitHub ↗</a>
+              </div>
+            </div>
+
+            <h3>AWS Infrastructure Troubleshooting Chatbot</h3>
+
+            <div class="case-columns">
+              <div>
+                <span class="col-label">PROBLEM</span>
+                <p>Diagnosing AWS infrastructure incidents often requires jumping across CloudWatch logs, IAM policies, VPC routes, and service consoles.</p>
+              </div>
+              <div>
+                <span class="col-label">SOLUTION</span>
+                <p>Built an AI-powered conversational troubleshooting assistant designed to inspect AWS infrastructure context and guide root-cause analysis.</p>
+              </div>
+              <div>
+                <span class="col-label">MEASURABLE IMPACT</span>
+                <p class="impact-text">Streamlines incident triage and root-cause discovery through a single conversational interface for AWS operations.</p>
+              </div>
+            </div>
+
+            <div class="inline-arch" aria-label="Architecture Flow">
+              <span class="arch-step">Engineer Query</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">Chatbot Interface</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">LLM Reasoning</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">AWS Diagnostics</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step accent">Root-Cause Guidance</span>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">AWS</span>
+              <span class="tag">Python</span>
+              <span class="tag">AI Chatbot</span>
+              <span class="tag">Troubleshooting</span>
+              <span class="tag">CloudOps</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="case-row">
+            <div class="case-header">
+              <div class="case-id-group">
+                <span class="case-index">02</span>
+                <span class="case-pill">15+ Terraform Modules · 5 Envs</span>
+              </div>
+              <div class="case-links">
+                <button class="link-btn" data-modal="case-2">Expand Diagram</button>
+                <a href="https://github.com/rits1309/wanda-altcloud-infra-code" target="_blank" rel="noopener noreferrer" class="link-btn muted">GitHub ↗</a>
+              </div>
+            </div>
+
+            <h3>Modular AWS Cloud Infrastructure &amp; DevSecOps Pipeline (Wanda AltCloud)</h3>
+
+            <div class="case-columns">
+              <div>
+                <span class="col-label">PROBLEM</span>
+                <p>Multi-environment AWS workloads (<code>develop</code>, <code>uat</code>, <code>prod</code>) required isolated state, zero committed <code>.tfvars</code>, and automated security gates before apply.</p>
+              </div>
+              <div>
+                <span class="col-label">SOLUTION</span>
+                <p>Architected 14+ modular Terraform modules (VPC, ALB, API Gateway, ECS, RDS, Cognito, KMS, IAM, S3) with S3 workspace state, Gitleaks/Trivy gates, and GitHub Actions OIDC.</p>
+              </div>
+              <div>
+                <span class="col-label">MEASURABLE IMPACT</span>
+                <p class="impact-text">Standardized multi-environment AWS provisioning with runtime-fetched S3 <code>.tfvars</code>, strict secret-leak guards, and verified Cognito-to-RDS request flow.</p>
+              </div>
+            </div>
+
+            <div class="inline-arch" aria-label="Architecture Flow">
+              <span class="arch-step">Cognito Auth</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">API Gateway</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">VPC Link + ALB</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step">ECS Compute</span>
+              <span class="arch-sep">→</span>
+              <span class="arch-step accent">RDS + KMS / Secrets</span>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Terraform</span>
+              <span class="tag">AWS ECS</span>
+              <span class="tag">API Gateway</span>
+              <span class="tag">Cognito</span>
+              <span class="tag">RDS</span>
+              <span class="tag">KMS</span>
+              <span class="tag">Gitleaks</span>
+              <span class="tag">Trivy</span>
+              <span class="tag">GitHub Actions</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section id="skills" class="section section-border">
+      <div class="container">
+        <span class="section-index">02 — CAPABILITIES &amp; CREDENTIALS</span>
+        <h2>Skills &amp; Certifications</h2>
+
+        <div class="certs-strip" aria-label="Certifications">
+          <div class="cert-item">
+            <span class="cert-code">AWS-SAP</span>
+            <div>
+              <h3>AWS Certified Solutions Architect – Professional</h3>
+              <p>Amazon Web Services</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <span class="cert-code">AWS-SAA</span>
+            <div>
+              <h3>AWS Certified Solutions Architect – Associate</h3>
+              <p>Amazon Web Services</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <span class="cert-code">HCP-TA</span>
+            <div>
+              <h3>HashiCorp Certified: Terraform Associate</h3>
+              <p>HashiCorp</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-table">
+          <div class="skill-row">
+            <h3>CI/CD &amp; Source Control</h3>
+            <p>GitHub Actions, Jenkins, AWS CodePipeline, CodeBuild, CodeDeploy, ArgoCD (GitOps), Git &amp; GitHub (feature branching, pull requests, peer reviews)</p>
+          </div>
+          <div class="skill-row">
+            <h3>Security in Delivery</h3>
+            <p>Semgrep (SAST), Checkov (IaC policy), Trivy (container/Terraform scanning, SBOM), Gitleaks (secrets scanning), SARIF reporting, severity-based gating, ECR image scanning, OIDC federation, IAM, KMS, Secrets Manager</p>
+          </div>
+          <div class="skill-row">
+            <h3>Infrastructure as Code</h3>
+            <p>Terraform (modules, remote state, workspaces, plan reviews), AWS CloudFormation</p>
+          </div>
+          <div class="skill-row">
+            <h3>Kubernetes &amp; Containers</h3>
+            <p>Docker, Kubernetes (EKS, Helm, RBAC, network policies, IRSA), ECS Fargate, ECR</p>
+          </div>
+          <div class="skill-row">
+            <h3>AI &amp; Automation</h3>
+            <p>Claude Code (AI-assisted engineering), Amazon Bedrock AgentCore (AI agent runtimes, JWT/Cognito auth), Bash, AWS Lambda, EventBridge, Systems Manager</p>
+          </div>
+          <div class="skill-row">
+            <h3>Observability</h3>
+            <p>Datadog, CloudWatch, Prometheus, Grafana, Site24x7, centralized logging, alerting, runbooks, root-cause analysis</p>
+          </div>
+          <div class="skill-row">
+            <h3>Linux, Networking &amp; Cloud</h3>
+            <p>Linux, VPC, subnets, security groups, Route 53, Direct Connect, EC2, S3, RDS, Auto Scaling</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section section-border">
+      <div class="container">
+        <span class="section-index">03 — EXPERIENCE</span>
+        <h2>Professional Experience</h2>
+
+        <div class="exp-list">
+          <article class="exp-item">
+            <div class="exp-meta">
+              <div>
+                <h3>Senior Cloud Engineer — Stovl Consulting</h3>
+                <span class="exp-client">Client: WandaHealth — Strata Cloud Platform (AWS), Guide AI Agents (Amazon Bedrock AgentCore)</span>
+              </div>
+              <span class="exp-role">Jul 2026 – Present</span>
+            </div>
+            <ul class="exp-points">
+              <li>Built a PR-level security scanning pipeline (Semgrep, Checkov, Ruff) covering ~180 Python files and all Terraform with severity-based gating and a unified SARIF HTML dashboard before merge.</li>
+              <li>Eliminated long-lived AWS credentials from CI via OIDC in GitHub Actions, adding Gitleaks secrets scanning and Trivy scans with SBOM generation.</li>
+              <li>Isolated coach and member AI agents on Amazon Bedrock AgentCore using separate Cognito pools, per-runtime JWT authorizers, least-privilege IAM roles, and customer-managed KMS keys; replaced ECR builds with versioned S3 packages.</li>
+              <li>Standardized infrastructure into 15+ reusable Terraform modules with S3 remote state and workspace isolation (~3 deployments/week across 5 environments at ~20 mins each), accelerated with Claude Code.</li>
+              <li>Launched 15+ microservices on ECS Fargate and EKS with auto-scaling, health checks, circuit-breaker rollbacks, and proactive CloudWatch &amp; Datadog alerts.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-meta">
+              <div>
+                <h3>Cloud Engineer — Cloudthat Technology</h3>
+                <span class="exp-client">Bangalore · Promoted from Research Associate</span>
+              </div>
+              <span class="exp-role">Sep 2025 – Jul 2026</span>
+            </div>
+            <ul class="exp-points">
+              <li>Implemented Jenkins CI/CD pipelines with Terraform validation and pre-deployment security scanning.</li>
+              <li>Scheduled off-hours EKS node scaling with EventBridge and Lambda (~10% compute cost reduction) and automated tagging of 10,000+ resources across 20–25 AWS accounts.</li>
+              <li>Scripted patch upgrades for 100+ EC2 servers using Bash and AWS Systems Manager; ran ArgoCD GitOps on EKS with IRSA and network policies.</li>
+              <li>Completed AWS Well-Architected security &amp; cost pillar reviews for a government-backed council client, remediating 1,000+ Security Hub findings and maintaining ~98% EKS SLA compliance.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-meta">
+              <div>
+                <h3>Research Associate, AWS Infrastructure — Cloudthat Technology</h3>
+                <span class="exp-client">Bangalore</span>
+              </div>
+              <span class="exp-role">Jan 2023 – Aug 2025</span>
+            </div>
+            <ul class="exp-points">
+              <li>Migrated legacy workloads to AWS and standardized client dev and production environments with SOPs, runbooks, and consistent VPC and security group architecture.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section section-border">
+      <div class="container">
+        <span class="section-index">04 — EDUCATION</span>
+        <h2>Academic Background</h2>
+        <div class="edu-card">
+          <div>
+            <h3>Bachelor of Engineering (BE), Computer Science</h3>
+            <p class="edu-school">Bangalore Technological Institute, Bangalore</p>
+          </div>
+          <div class="edu-meta">
+            <span class="case-pill">8.62 CGPA</span>
+            <span class="exp-role">May 2023</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="section-index">05 — CONTACT</span>
+        <h2>Let's work together.</h2>
+        <p class="footer-sub">Based in Bangalore, India · +91-6290840963 · Open to DevSecOps &amp; Cloud Engineering roles.</p>
+      </div>
+      <div class="footer-contact">
+        <div class="email-pill">
+          <a href="mailto:ritu.dutta1309@gmail.com">ritu.dutta1309@gmail.com</a>
+          <button id="copy-email" class="copy-btn" type="button">Copy</button>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/rits1309" target="_blank" rel="noopener noreferrer">GitHub (@rits1309) ↗</a>
+          <a href="https://www.linkedin.com/in/duttaritushree" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="assets/Ritushree_Dutta_DevSecOpS.pdf" download>Resume (PDF) ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <span>© <span id="year"></span> Ritushree Dutta</span>
+      <span>Hosted on GitHub Pages · rits1309.github.io</span>
+    </div>
+  </footer>
+
+  <!-- Architecture Diagram Modal -->
+  <div id="arch-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Close modal" data-close-modal>&times;</button>
+      <span id="modal-kicker" class="section-index">ARCHITECTURE</span>
+      <h3 id="modal-title"></h3>
+      <div id="modal-diagram" class="modal-diagram"></div>
+      <div id="modal-details" class="modal-details"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
