@@ -82,12 +82,7 @@ Open <http://localhost:8080>.
 
 ## Work with me
 
-Tell me about your project and I'll reply with questions and a rough plan. The first call is free.
-
-- Email: [ritu.dutta1309@gmail.com](mailto:ritu.dutta1309@gmail.com)
-- WhatsApp: [+91 62908 40963](https://wa.me/916290840963)
-- LinkedIn: [duttaritushree](https://www.linkedin.com/in/duttaritushree)
-- GitHub: [@rits1309](https://github.com/rits1309)
+Use the contact form on the site: https://rits1309.github.io/#contact
 
 ---
 
