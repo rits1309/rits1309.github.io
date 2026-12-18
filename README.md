@@ -37,7 +37,7 @@ My freelance portfolio. It explains what I build, shows real work, and gives cli
 
 - **[AABHA](https://dbsko5bhpx48x.cloudfront.net)** is a catalogue and ordering site for a handmade candle studio. It has filters, search and a cart that sends the order to WhatsApp. It runs on S3 and CloudFront. [Code](https://github.com/rits1309/aabha-candle-studio)
 - **[CloudOps AI Assistant](https://github.com/rits1309/AWS-Infrastructure-Troubleshooting-Chatbot)** is a chat web app on Amazon Bedrock that helps engineers diagnose AWS and Kubernetes issues from runbooks.
-- **The Mind Commons** is a client website. The code is private to protect the client's work.
+- **[The Mind Commons](https://d17i47re33d9d2.cloudfront.net)** is a client website for a mental health and wellbeing collective. It runs on S3 and CloudFront, managed with Terraform. The code is private to protect the client's work.
 
 ## How the site is built
 

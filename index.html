@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261218" />
+  <link rel="stylesheet" href="styles.css?v=20261219" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -233,7 +233,55 @@
             </div>
           </article>
 
-          <!-- Add real client projects here. Copy the AABHA card above and replace the text. Only add results you can prove. -->
+          <!-- Featured: The Mind Commons (client work, code is private) -->
+          <article class="work-card work-featured">
+            <div class="work-head">
+              <span class="pill">Client website &middot; Mental health</span>
+              <div class="work-links">
+                <a href="https://d17i47re33d9d2.cloudfront.net" target="_blank" rel="noopener noreferrer">Live site &#8599;</a>
+                <span class="private-note">Code is private</span>
+              </div>
+            </div>
+            <div class="featured-body featured-wide">
+              <div class="featured-text">
+                <h3>The Mind Commons</h3>
+                <p class="work-summary">A website for a mental health and wellbeing collective in Karnataka. It explains their programmes, lets people get involved, and puts a "Need help now" page one click away.</p>
+                <div class="work-columns">
+                  <div>
+                    <span class="col-label">What I built</span>
+                    <ul>
+                      <li>Multi-page site: Home, About, Programmes, Get Involved, Partners, Gallery, FAQ and Contact</li>
+                      <li>Homepage hero slideshow and a photo gallery the team can add to with a script</li>
+                      <li>A dedicated "Need help now" page for people in distress</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="col-label">How it runs</span>
+                    <ul>
+                      <li>Private S3 bucket behind CloudFront, HTTPS only, in Mumbai</li>
+                      <li>Infrastructure in Terraform with remote state and locking</li>
+                      <li>One command uploads changes and clears the CDN cache</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+                  <span class="tag">AWS S3</span><span class="tag">CloudFront</span><span class="tag">Terraform</span>
+                </div>
+              </div>
+              <div class="shot-stack">
+                <figure class="browser">
+                  <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <img src="assets/work/mindcommons-desktop.jpg" width="1200" height="750" loading="lazy" alt="Home page of The Mind Commons website with the headline 'Healing, beyond the four walls of the therapy room' over an illustration of a village gathering" />
+                </figure>
+                <figure class="phone phone-float">
+                  <img src="assets/work/mindcommons-mobile.jpg" width="400" height="800" loading="lazy" alt="The Mind Commons website on a phone, showing the same headline and a Need Help Now button" />
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- Add more real client projects here. Copy a featured card above and replace the text. Only add results you can prove. -->
 
           <article class="work-card">
             <div class="work-head">
@@ -243,7 +291,7 @@
               </div>
             </div>
             <figure class="work-shot">
-              <img src="assets/work/cloudops-chat.jpg" width="1024" height="479" loading="lazy" alt="CloudOps AI Assistant chat interface with quick prompts for EKS, IAM and load balancer errors" />
+              <img src="assets/work/cloudops-architecture.jpg" width="1200" height="670" loading="lazy" alt="Architecture diagram of the CloudOps AI Assistant: web UI, Cognito, API Gateway, Lambda and Amazon Bedrock Knowledge Base, plus a CloudWatch to EventBridge to SNS alert flow" />
             </figure>
             <h3>CloudOps AI Assistant</h3>
             <p class="work-summary">A chat web app that helps engineers diagnose AWS and Kubernetes problems from internal runbooks, with sources shown for each answer.</p>
@@ -256,17 +304,6 @@
               <span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Amazon Bedrock</span>
               <span class="tag">Cognito</span><span class="tag">Lambda</span><span class="tag">Terraform</span>
             </div>
-          </article>
-
-          <article class="work-card">
-            <div class="work-head">
-              <span class="pill">Client website</span>
-              <div class="work-links">
-                <span class="private-note">Private repository</span>
-              </div>
-            </div>
-            <h3>The Mind Commons</h3>
-            <p class="work-summary">A website I built for a client. The code is private to protect the client's work. I'm happy to walk through the build, the decisions and the result on a call.</p>
           </article>
 
           <article class="work-card">
@@ -485,6 +522,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261218"></script>
+  <script src="script.js?v=20261219"></script>
 </body>
 </html>
