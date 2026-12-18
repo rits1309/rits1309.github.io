@@ -42,18 +42,17 @@ My freelance portfolio. It explains what I build, shows real work, and gives cli
 ## How the site is built
 
 - **Plain HTML, CSS and JavaScript.** There is no framework and no build step, so pages stay fast and easy to maintain.
-- **Light and dark themes** that remember the visitor's choice.
 - **Accessible by default.** It has a skip link, visible focus states, keyboard-friendly FAQ and menu, and respects reduced-motion settings.
 - **Responsive layout** from phone to wide desktop.
-- **Contact form without a server.** The static site builds a `mailto:` link from the form fields.
+- **Contact form without a server.** The static site builds a Gmail compose link from the form fields, with a `mailto:` fallback.
 
 ## Project structure
 
 ```text
 .
 ├── index.html          # Page content and structure
-├── styles.css          # Design system, layout and themes
-├── script.js           # Theme toggle, menu, copy email, contact form, scroll reveal
+├── styles.css          # Design system and layout
+├── script.js           # Menu, copy email, contact form, scroll reveal
 ├── assets/
 │   ├── preview.png     # Screenshot used in this README
 │   └── Ritushree_Dutta_DevSecOpS.pdf

@@ -6,26 +6,6 @@
     yearEl.textContent = new Date().getFullYear();
   }
 
-  // Theme toggle (defaults to light)
-  const themeToggle = document.getElementById('theme-toggle');
-  const root = document.documentElement;
-  if (localStorage.getItem('portfolio-theme') === 'dark') {
-    root.setAttribute('data-theme', 'dark');
-  }
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      const isDark = root.getAttribute('data-theme') === 'dark';
-      if (isDark) {
-        root.removeAttribute('data-theme');
-        localStorage.setItem('portfolio-theme', 'light');
-      } else {
-        root.setAttribute('data-theme', 'dark');
-        localStorage.setItem('portfolio-theme', 'dark');
-      }
-    });
-  }
-
   // Mobile navigation toggle
   const navToggle = document.querySelector('.nav-toggle');
   const navLinks = document.getElementById('nav-links');
@@ -60,20 +40,43 @@
     });
   }
 
-  // Contact form: build a mailto link (the site is static, so there is no server to post to)
+  // Contact form: open a Gmail compose window (the site is static, so there is no server to post to)
   const form = document.getElementById('contact-form');
-  if (form) {
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      const subject = `Project enquiry: ${data.get('type')}`;
-      const body = [
+  const mailtoFallback = document.getElementById('mailto-fallback');
+
+  function buildMessage() {
+    const data = new FormData(form);
+    return {
+      subject: `Project enquiry: ${data.get('type')}`,
+      body: [
         `Name: ${data.get('name')}`,
         `Email: ${data.get('email')}`,
         `Looking for: ${data.get('type')}`,
         '',
         String(data.get('message')),
-      ].join('\n');
+      ].join('\n'),
+    };
+  }
+
+  if (form) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const { subject, body } = buildMessage();
+      const gmailUrl =
+        'https://mail.google.com/mail/?view=cm&fs=1' +
+        `&to=${encodeURIComponent(EMAIL)}` +
+        `&su=${encodeURIComponent(subject)}` +
+        `&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank', 'noopener');
+    });
+  }
+
+  // "Use another email app" link: same message through the default mail app
+  if (form && mailtoFallback) {
+    mailtoFallback.addEventListener('click', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const { subject, body } = buildMessage();
       window.location.href =
         `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
