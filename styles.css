@@ -487,6 +487,12 @@ h3 {
   text-decoration: none;
 }
 
+.private-note {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
 .work-links a.muted {
   color: var(--text-muted);
 }

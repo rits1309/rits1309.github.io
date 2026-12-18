@@ -27,7 +27,7 @@ My freelance portfolio. It explains what I build, shows real work, and gives cli
 | Section | What it covers |
 |---|---|
 | **Services** | Business websites, catalogues with WhatsApp ordering, web apps on AWS, hosting, security checks, cost review |
-| **Selected work** | AABHA candle studio website, CloudOps AI Assistant, Dockerized Flask app on EC2, and this site |
+| **Selected work** | AABHA candle studio website, The Mind Commons client website, CloudOps AI Assistant, and this site |
 | **Background** | Cloud engineering experience and certifications that back up the freelance work |
 | **How we work** | Discover, plan and design, build and deploy, launch and support |
 | **Packages** | Starter site, business site with cloud hosting, web app with AWS backend |
@@ -37,7 +37,7 @@ My freelance portfolio. It explains what I build, shows real work, and gives cli
 
 - **[AABHA](https://dbsko5bhpx48x.cloudfront.net)** is a catalogue and ordering site for a handmade candle studio. It has filters, search and a cart that sends the order to WhatsApp. It runs on S3 and CloudFront. [Code](https://github.com/rits1309/aabha-candle-studio)
 - **[CloudOps AI Assistant](https://github.com/rits1309/AWS-Infrastructure-Troubleshooting-Chatbot)** is a chat web app on Amazon Bedrock that helps engineers diagnose AWS and Kubernetes issues from runbooks.
-- **[Flask on EC2](https://github.com/rits1309/python-CI-CD)** is a Dockerized Python app deployed automatically with GitHub Actions.
+- **The Mind Commons** is a client website. The code is private to protect the client's work.
 
 ## How the site is built
 
